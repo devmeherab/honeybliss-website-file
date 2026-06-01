@@ -1,0 +1,6 @@
+{
+  "name": "Honeybliss Boutique",
+  "description": "Premium luxury women's fashion e-commerce platform curated for the Bangladesh market, featuring exquisite Shalwar Kameez, Long Kurtis, Short Kurtis, and exclusive Eid Collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
